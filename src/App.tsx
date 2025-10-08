@@ -1,9 +1,10 @@
+import Auth from './components/auth'
 
 function App() {
 
   return (
-    <div className="text-red-600">
-      The home page
+    <div className="">
+      <Auth />
     </div>
   )
 }
